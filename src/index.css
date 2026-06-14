@@ -1,13 +1,99 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+body{
+    margin:0;
+    background:#071328;
+    font-family:Arial;
 }
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0f172a;
+    padding:18px 40px;
+}
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+}
+.menu{
+    display:flex;
+    gap:30px;
+}
+.menu a{
+    color:white;
+    text-decoration:none;
+}
+.hero{
+    text-align:center;
+    margin-top:40px;
+}
+.hero h1{
+    color:white;
+    font-size:42px;
+}
+.hero p{
+    color:#9ca3af;
+}
+.stats{
+    width:90%;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+.stat{
+    background:#16243c;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    color:white;
+}
+.container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    padding-bottom:50px;
+}
+.card{
+    background:#16243c;
+    border-radius:15px;
+    padding:15px;
+    color:white;
+}
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.card h2{
+    font-size:24px;
+}
+.card h3{
+    color:#60a5fa;
+}
+.aman{
+    background:green;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+}
+.waspada{
+    background:orange;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+}
+.bahaya{
+    background:red;
+    color:white;
+    padding:5px 12px;
+    border-radius:20px;
+}
+.footer{
+    text-align:center;
+    color:white;
+    padding:30px;
 }

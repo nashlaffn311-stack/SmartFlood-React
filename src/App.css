@@ -1,38 +1,106 @@
-.App {
-  text-align: center;
+body{
+background:#060c1f;
+margin:0;
+font-family:Inter,sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.topbar{
+background:rgba(10,20,50,.8);
+padding:20px 40px;
+backdrop-filter:blur(10px);
+border-bottom:1px solid rgba(255,255,255,.1);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.logo{
+margin:0;
+color:white;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.subtitle{
+margin-top:5px;
+color:#94a3b8;
 }
 
-.App-link {
-  color: #61dafb;
+.page-content{
+padding:40px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.page-title{
+color:white;
+font-size:28px;
+}
+
+.page-subtitle{
+color:#94a3b8;
+margin-bottom:25px;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:rgba(15,25,60,.7);
+padding:15px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,.1);
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+.card img{
+height:180px;
+}
+
+.card-title{
+color:white;
+font-size:18px;
+margin-bottom:20px;
+}
+
+.data-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.data-table th{
+padding:15px;
+background:#1a3a6b;
+color:white;
+}
+
+.data-table td{
+padding:15px;
+color:white;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.data-table tr:hover{
+background:rgba(255,255,255,.04);
+}
+
+.badge{
+padding:6px 12px;
+border-radius:20px;
+font-size:13px;
+font-weight:bold;
+}
+
+.badge-aman{
+background:#14532d;
+color:#22c55e;
+}
+
+.badge-waspada{
+background:#78350f;
+color:#f59e0b;
+}
+
+.badge-bahaya{
+background:#7f1d1d;
+color:#ef4444;
 }
